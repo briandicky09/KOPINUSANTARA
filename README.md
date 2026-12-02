@@ -67,14 +67,13 @@ flowchart LR
 | :--- | :--- |
 | **Markup &amp; Styling** | HTML5 • CSS3 (`style.css`) • Bootstrap `5.3.3` (CDN) |
 | **Interaktivitas** | Vanilla JavaScript (`main.js` — active navigation state) |
-| **Lisensi** | MIT License ([LICENSE](LICENSE)) |
 
 <details>
 <summary><b>Struktur Berkas Proyek</b></summary>
 
 ```text
 KOPINUSANTARA/
-├── index.html                   # Halaman beranda
+└── index.html                   # Halaman beranda
 ├── produk.html                  # Katalog produk kopi nusantara
 ├── tentang.html                 # Profil & cerita toko
 ├── galeri.html                  # Galeri foto produk & aktivitas
@@ -82,7 +81,6 @@ KOPINUSANTARA/
 ├── kontak.html                  # Informasi & formulir kontak
 ├── main.js                      # Script penanda link navbar aktif
 ├── style.css                    # Styling kustom di atas Bootstrap 5
-└── LICENSE                      # MIT License
 ```
 
 </details>
