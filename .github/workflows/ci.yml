@@ -27,6 +27,9 @@ jobs:
       - name: Check JavaScript syntax
         run: node --check main.js
 
+      - name: Run unit tests
+        run: node --test
+
       - name: Verify local HTML links and asset references
         run: |
           python3 - <<'PY'
